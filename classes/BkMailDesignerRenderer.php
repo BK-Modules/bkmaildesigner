@@ -62,6 +62,7 @@ class BkMailDesignerRenderer
             'order_unit' => isset($s['order_unit']) ? $s['order_unit'] : 1,
             'line_style' => isset($s['line_style']) ? $s['line_style'] : 'plain',
             'button_style' => isset($s['button_style']) ? $s['button_style'] : 'solid',
+            'vars' => !empty($in['vars']) && is_array($in['vars']) ? self::stringVars($in['vars']) : [],
         ];
 
         $preheader = '';

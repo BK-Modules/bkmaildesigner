@@ -38,7 +38,7 @@
       },
       {
         "type": "box",
-        "html": "<p>Por opinar, con la nota que sea, te sumo <b>un mes más de actualizaciones y soporte</b> a tu licencia. No depende de que la opinión sea buena: me ayuda igual una de una estrella que una de cinco.</p>",
+        "html": "<p>{review_gift}</p>",
         "tone": "neutral"
       },
       {
@@ -85,7 +85,7 @@
       },
       {
         "type": "box",
-        "html": "<p>For reviewing, with whatever rating, I add <b>one more month of updates and support</b> to your licence. It does not depend on the review being good: a one-star review helps me as much as a five-star one.</p>",
+        "html": "<p>{review_gift}</p>",
         "tone": "neutral"
       },
       {
@@ -132,7 +132,7 @@
       },
       {
         "type": "box",
-        "html": "<p>Pour votre avis, quelle que soit la note, j'ajoute <b>un mois de mises à jour et de support</b> à votre licence. Cela ne dépend pas d'un avis positif : un avis à une étoile m'aide autant qu'un avis à cinq.</p>",
+        "html": "<p>{review_gift}</p>",
         "tone": "neutral"
       },
       {
@@ -179,7 +179,7 @@
       },
       {
         "type": "box",
-        "html": "<p>Per la tua recensione, con qualsiasi voto, aggiungo <b>un mese in più di aggiornamenti e assistenza</b> alla tua licenza. Non dipende dal fatto che sia positiva: una recensione da una stella mi aiuta quanto una da cinque.</p>",
+        "html": "<p>{review_gift}</p>",
         "tone": "neutral"
       },
       {
@@ -226,7 +226,7 @@
       },
       {
         "type": "box",
-        "html": "<p>Für deine Bewertung, egal mit wie vielen Sternen, bekommt deine Lizenz <b>einen Monat mehr Updates und Support</b>. Das hängt nicht davon ab, ob sie positiv ist: Eine Bewertung mit einem Stern hilft mir genauso wie eine mit fünf.</p>",
+        "html": "<p>{review_gift}</p>",
         "tone": "neutral"
       },
       {

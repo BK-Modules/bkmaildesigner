@@ -73,7 +73,7 @@ class BkMailDesignerBlocks
 
     /**
      * @param array $blocks Lista de bloques ya validada con sanitize()
-     * @param array $ctx    ['align' => left|right, 'labels' => textos de la tabla de pedido]
+     * @param array $ctx    ['align' => left|right, 'labels' => textos de la tabla de pedido, 'vars' => variables del envío]
      *
      * @return string Filas <tr> para la tabla del cuerpo
      */
@@ -89,7 +89,7 @@ class BkMailDesignerBlocks
             // seleccionar un bloque haciendo clic en el correo y no en la lista de la izquierda.
             self::$index = !empty($ctx['mark']) ? (int) $index : null;
             // Un bloque sin contenido no deja un hueco en el correo: no se pinta
-            $out .= self::isEmpty($block) ? '' : self::$method($block, $ctx);
+            $out .= self::isEmpty($block, isset($ctx['vars']) ? $ctx['vars'] : []) ? '' : self::$method($block, $ctx);
         }
         self::$index = null;
 
@@ -105,29 +105,37 @@ class BkMailDesignerBlocks
      * Un título sin texto, un botón sin rótulo o una imagen sin dirección no son un bloque vacío
      * en la pantalla: son un hueco, una raya o el icono de imagen rota en el correo del cliente.
      *
+     * El contenido se juzga con las variables del envío ya puestas: un bloque cuyo contenido es una
+     * variable que llega vacía tampoco se pinta. Es lo que deja a un módulo decidir, envío a envío,
+     * si sale un recuadro entero.
+     *
      * @param array $block
+     * @param array $vars  {clave} => valor del envío
      *
      * @return bool
      */
-    private static function isEmpty(array $block)
+    private static function isEmpty(array $block, array $vars)
     {
+        $filled = function ($value) use ($vars) {
+            return strtr((string) $value, $vars);
+        };
         switch ($block['type']) {
             case 'heading':
             case 'button':
-                return trim($block['text']) === '';
+                return trim($filled($block['text'])) === '';
             case 'text':
             case 'box':
-                return trim(strip_tags($block['html'], '<img><table><hr>')) === '';
+                return trim(strip_tags($filled($block['html']), '<img><table><hr>')) === '';
             case 'image':
                 return $block['src'] === '';
             case 'media':
-                return $block['src'] === '' && trim(strip_tags($block['html'])) === '';
+                return $block['src'] === '' && trim(strip_tags($filled($block['html']))) === '';
             case 'html':
-                return trim($block['html']) === '';
+                return trim($filled($block['html'])) === '';
             case 'columns':
                 $all = $block['left'] . $block['right'] . ($block['count'] === '3' ? $block['third'] : '');
 
-                return trim(strip_tags($all, '<img><table><hr>')) === '';
+                return trim(strip_tags($filled($all), '<img><table><hr>')) === '';
             default:
                 return false;
         }
