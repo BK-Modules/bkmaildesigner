@@ -82,6 +82,8 @@ class BkMailDesigner extends Module
 
     public function install()
     {
+        BkMailDesignerLogger::moveLegacyLog();
+
         if (!parent::install()) {
             return false;
         }
