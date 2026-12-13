@@ -99,7 +99,6 @@ final class InstallReporter
             curl_setopt($ch, CURLOPT_MAXREDIRS, 2);
             curl_setopt($ch, CURLOPT_USERAGENT, 'BkModulesRegistry/' . self::REVISION);
             curl_exec($ch);
-            curl_close($ch);
         } catch (\Exception $e) {
             // Silencioso por diseño: el aviso es informativo y nunca bloquea al módulo.
         } catch (\Throwable $e) {

@@ -145,7 +145,6 @@ final class Catalog
         curl_setopt($ch, CURLOPT_USERAGENT, 'BkModulesRegistry/' . self::REVISION);
         $response = curl_exec($ch);
         $status = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
-        curl_close($ch);
 
         if ($status !== 200 || !$response) {
             return null;
