@@ -81,8 +81,20 @@ class BkMailDesignerLogger
         if (!is_dir($legacy)) {
             return;
         }
-        if (is_file($legacy . self::FILE) && !is_file(self::path())) {
-            @rename($legacy . self::FILE, self::path());
+        // El actual y el rotado. Invariante: la carpeta solo se borra con todo su registro ya en var/logs
+        foreach (['', '.1'] as $suffix) {
+            $source = $legacy . self::FILE . $suffix;
+            $target = self::path() . $suffix;
+            if (!is_file($source)) {
+                continue;
+            }
+            $moved = is_file($target)
+                ? file_put_contents($target, file_get_contents($source) . file_get_contents($target), LOCK_EX) !== false
+                    && @unlink($source)
+                : @rename($source, $target);
+            if (!$moved) {
+                return;
+            }
         }
         Tools::deleteDirectory($legacy);
     }
