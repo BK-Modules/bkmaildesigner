@@ -558,9 +558,9 @@
         <source>Import</source>
         <target>Importa</target>
       </trans-unit>
-      <trans-unit id="6ecffdb47ead86737dd038c522876800">
-        <source>Imported: %count% emails.</source>
-        <target>Importate: %count% email.</target>
+      <trans-unit id="24f009c19fb8ce71167bdb2dd81bbf23">
+        <source>Emails imported: %count%.</source>
+        <target>Email importate: %count%.</target>
       </trans-unit>
       <trans-unit id="af044ded6b568a686aeca1e9ffbf70c3">
         <source>Importing overwrites the design and the emails the file carries. Anything the file does not mention is left alone.</source>

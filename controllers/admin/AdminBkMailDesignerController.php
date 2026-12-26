@@ -415,7 +415,7 @@ class AdminBkMailDesignerController extends ModuleAdminController
         }
 
         BkMailDesignerLogger::confirmation('Importadas ' . $result['templates'] . ' plantillas');
-        $this->confirmations[] = $this->module->t('Imported: %count% emails.', ['%count%' => $result['templates']]);
+        $this->confirmations[] = $this->module->t('Emails imported: %count%.', ['%count%' => $result['templates']]);
     }
 
     private function processSettings()
