@@ -4,7 +4,9 @@
   "en": "Your voucher at {shop_name}",
   "fr": "Votre bon de réduction chez {shop_name}",
   "it": "Il tuo buono su {shop_name}",
-  "de": "Ihr Gutschein bei {shop_name}"
+  "de": "Ihr Gutschein bei {shop_name}",
+  "pl": "Twój kupon rabatowy w sklepie {shop_name}",
+  "cs": "Vaše slevová poukázka v obchodě {shop_name}"
  },
  "blocks": {
   "es": [
@@ -132,6 +134,58 @@
    {
     "type": "button",
     "text": "Zum Shop",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Masz kupon rabatowy, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Użyj tego kodu przy następnych zakupach:</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p><b>{voucher_num}</b></p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Przejdź do sklepu",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Máte slevovou poukázku, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Použijte tento kód při příštím nákupu:</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p><b>{voucher_num}</b></p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Přejít do obchodu",
     "url": "{shop_url}",
     "align": "left",
     "style": ""

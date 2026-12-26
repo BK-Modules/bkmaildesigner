@@ -86,6 +86,82 @@
         <source>Free</source>
         <target>Offert</target>
       </trans-unit>
+      <trans-unit id="e39e74fb4e80ba656f773669ed50315a">
+        <source>Mary</source>
+        <target>Marie</target>
+      </trans-unit>
+      <trans-unit id="56c052be7cc218dbc1a4092a9db64c50">
+        <source>Taylor</source>
+        <target>Dupont</target>
+      </trans-unit>
+      <trans-unit id="c96da02bba97aedfd26136e980ae3761">
+        <source>mary@example.com</source>
+        <target>marie@example.com</target>
+      </trans-unit>
+      <trans-unit id="a3da87e518a110edaa2554a2d11d8062">
+        <source>Anne Cooper</source>
+        <target>Anne Martin</target>
+      </trans-unit>
+      <trans-unit id="ba516115f579f2b2b8077a89e24baa7e">
+        <source>Hi, could you confirm the delivery date? Thank you.</source>
+        <target>Bonjour, pourriez-vous me confirmer la date de livraison ? Merci.</target>
+      </trans-unit>
+      <trans-unit id="ae4f7116c045882c588813555c4f85a1">
+        <source>Hi Mary, your order ships tomorrow and will reach you within 48 hours. Best regards.</source>
+        <target>Bonjour Marie, votre commande part demain et vous parviendra sous 48 heures. Cordialement.</target>
+      </trans-unit>
+      <trans-unit id="3286b62932e2ee4aae2ab2b1618e9ca3">
+        <source>We spoke to the customer by phone and are waiting for an answer.</source>
+        <target>Nous avons parlé au client par téléphone et attendons sa réponse.</target>
+      </trans-unit>
+      <trans-unit id="242d4d1d32344372be1dd07824885b58">
+        <source>Sample product</source>
+        <target>Produit d'exemple</target>
+      </trans-unit>
+      <trans-unit id="72e03b0fd906f555bb13cb890be46735">
+        <source>products.csv</source>
+        <target>produits.csv</target>
+      </trans-unit>
+      <trans-unit id="b383cc6d0e4ab5bfab94b4452a916ee5">
+        <source>Package received</source>
+        <target>Colis reçu</target>
+      </trans-unit>
+      <trans-unit id="8a23324d12bc922e45a99877655d4689">
+        <source>WELCOME10</source>
+        <target>BIENVENUE10</target>
+      </trans-unit>
+      <trans-unit id="795a0d07befa10e02f183f773903b3a1">
+        <source>Example Bank</source>
+        <target>Banque Exemple</target>
+      </trans-unit>
+      <trans-unit id="b6f0a39feb4b12d40968c199f9833e53">
+        <source>1 Example Street&lt;br&gt;10001 Example City</source>
+        <target>1 rue de l'Exemple&lt;br&gt;75001 Paris</target>
+      </trans-unit>
+      <trans-unit id="4ac7b1a51b8888b224270481f231aeb8">
+        <source>Example Carrier</source>
+        <target>Transporteur Exemple</target>
+      </trans-unit>
+      <trans-unit id="1d565b9e5303987bb1b1938d5d458bca">
+        <source>Card</source>
+        <target>Carte bancaire</target>
+      </trans-unit>
+      <trans-unit id="382ab522931673c11e398ead1b7b1678">
+        <source>Accepted</source>
+        <target>Acceptée</target>
+      </trans-unit>
+      <trans-unit id="e2a611b6c2f89e53f0c6d0f5b2ae8afb">
+        <source>Not what I expected</source>
+        <target>Ce n'est pas ce que j'attendais</target>
+      </trans-unit>
+      <trans-unit id="75ab412ca29c8683f95ecc79814e85aa">
+        <source>Sample blog post</source>
+        <target>Article d'exemple du blog</target>
+      </trans-unit>
+      <trans-unit id="3af5869f81d1c78bed7c00a455ab2279">
+        <source>Very useful, thanks for the post.</source>
+        <target>Très utile, merci pour l'article.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

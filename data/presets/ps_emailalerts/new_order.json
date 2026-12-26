@@ -4,7 +4,9 @@
   "en": "New order {order_name}",
   "fr": "Nouvelle commande {order_name}",
   "it": "Nuovo ordine {order_name}",
-  "de": "Neue Bestellung {order_name}"
+  "de": "Neue Bestellung {order_name}",
+  "pl": "Nowe zamówienie {order_name}",
+  "cs": "Nová objednávka {order_name}"
  },
  "blocks": {
   "es": [
@@ -187,6 +189,80 @@
    {
     "type": "button",
     "text": "Bestellung öffnen",
+    "url": "{admin_order_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Nowe zamówienie od: {firstname} {lastname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Zamówienie <b>{order_name}</b> z dnia {date}. Klient: {firstname} {lastname} ({email}).</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "order",
+    "source": "items",
+    "discount_source": "discounts",
+    "totals": true,
+    "labels": {}
+   },
+   {
+    "type": "box",
+    "html": "<p><b>Płatność:</b> {payment} &nbsp;·&nbsp; <b>Przewoźnik:</b> {carrier}</p>",
+    "tone": "neutral"
+   },
+   {
+    "type": "addresses",
+    "labels": {}
+   },
+   {
+    "type": "button",
+    "text": "Otwórz zamówienie",
+    "url": "{admin_order_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Nová objednávka od: {firstname} {lastname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Objednávka <b>{order_name}</b> ze dne {date}. Zákazník: {firstname} {lastname} ({email}).</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "order",
+    "source": "items",
+    "discount_source": "discounts",
+    "totals": true,
+    "labels": {}
+   },
+   {
+    "type": "box",
+    "html": "<p><b>Platba:</b> {payment} &nbsp;·&nbsp; <b>Dopravce:</b> {carrier}</p>",
+    "tone": "neutral"
+   },
+   {
+    "type": "addresses",
+    "labels": {}
+   },
+   {
+    "type": "button",
+    "text": "Otevřít objednávku",
     "url": "{admin_order_url}",
     "align": "left",
     "style": ""

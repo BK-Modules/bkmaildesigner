@@ -4,7 +4,9 @@
   "en": "Your return {id_order_return}: {state_order_return}",
   "fr": "Votre retour {id_order_return} : {state_order_return}",
   "it": "Il tuo reso {id_order_return}: {state_order_return}",
-  "de": "Ihre Rücksendung {id_order_return}: {state_order_return}"
+  "de": "Ihre Rücksendung {id_order_return}: {state_order_return}",
+  "pl": "Twój zwrot {id_order_return}: {state_order_return}",
+  "cs": "Vaše vrácení {id_order_return}: {state_order_return}"
  },
  "blocks": {
   "es": [
@@ -107,6 +109,48 @@
    {
     "type": "button",
     "text": "Meine Rücksendungen ansehen",
+    "url": "{my_account_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Nowe informacje o Twoim zwrocie, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Zwrot <b>{id_order_return}</b> ma teraz status <b>{state_order_return}</b>.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Zobacz moje zwroty",
+    "url": "{my_account_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Novinky k vašemu vrácení, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Vrácení <b>{id_order_return}</b> je teď ve stavu <b>{state_order_return}</b>.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Zobrazit moje vrácené produkty",
     "url": "{my_account_url}",
     "align": "left",
     "style": ""

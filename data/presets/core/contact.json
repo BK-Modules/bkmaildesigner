@@ -4,7 +4,9 @@
   "en": "Message from {email}",
   "fr": "Message de {email}",
   "it": "Messaggio da {email}",
-  "de": "Nachricht von {email}"
+  "de": "Nachricht von {email}",
+  "pl": "Wiadomość od: {email}",
+  "cs": "Zpráva od: {email}"
  },
  "blocks": {
   "es": [
@@ -132,6 +134,58 @@
    {
     "type": "button",
     "text": "Zum Shop",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Nowa wiadomość z formularza kontaktowego",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Wiadomość z formularza kontaktowego od: <b>{email}</b>. Zamówienie: {order_name}. Załącznik: {attached_file}.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p>{message}</p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Przejdź do sklepu",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Nová zpráva z kontaktního formuláře",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Zpráva z kontaktního formuláře od: <b>{email}</b>. Objednávka: {order_name}. Příloha: {attached_file}.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p>{message}</p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Přejít do obchodu",
     "url": "{shop_url}",
     "align": "left",
     "style": ""

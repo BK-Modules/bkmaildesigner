@@ -4,7 +4,9 @@
   "en": "New comment on “{post_title}”",
   "fr": "Nouveau commentaire sur « {post_title} »",
   "it": "Nuovo commento su «{post_title}»",
-  "de": "Neuer Kommentar zu „{post_title}“"
+  "de": "Neuer Kommentar zu „{post_title}“",
+  "pl": "Nowy komentarz do wpisu „{post_title}”",
+  "cs": "Nový komentář k článku „{post_title}“"
  },
  "blocks": {
   "es": [
@@ -132,6 +134,58 @@
    {
     "type": "button",
     "text": "Beitrag ansehen",
+    "url": "{post_link}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Nowy komentarz na blogu",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>{firstname} {lastname} komentuje wpis <b>{post_title}</b>:</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p>{comment_content}</p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Zobacz wpis",
+    "url": "{post_link}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Nový komentář na blogu",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>{firstname} {lastname} komentuje článek <b>{post_title}</b>:</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p>{comment_content}</p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Zobrazit článek",
     "url": "{post_link}",
     "align": "left",
     "style": ""

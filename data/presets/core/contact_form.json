@@ -4,7 +4,9 @@
   "en": "We have received your message",
   "fr": "Nous avons reçu votre message",
   "it": "Abbiamo ricevuto il tuo messaggio",
-  "de": "Wir haben Ihre Nachricht erhalten"
+  "de": "Wir haben Ihre Nachricht erhalten",
+  "pl": "Otrzymaliśmy Twoją wiadomość",
+  "cs": "Přijali jsme vaši zprávu"
  },
  "blocks": {
   "es": [
@@ -107,6 +109,48 @@
    {
     "type": "button",
     "text": "Zum Shop",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Dziękujemy za wiadomość, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Otrzymaliśmy Twoją wiadomość i odpowiemy najszybciej, jak to możliwe. Zachowaj ten e-mail jako potwierdzenie.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Przejdź do sklepu",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Děkujeme za zprávu, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Vaši zprávu jsme přijali a odpovíme co nejdříve. Tento e-mail si uschovejte jako potvrzení.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Přejít do obchodu",
     "url": "{shop_url}",
     "align": "left",
     "style": ""

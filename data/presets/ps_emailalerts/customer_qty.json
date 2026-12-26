@@ -4,7 +4,9 @@
   "en": "Back in stock: {product}",
   "fr": "De nouveau disponible : {product}",
   "it": "Di nuovo disponibile: {product}",
-  "de": "Wieder verfügbar: {product}"
+  "de": "Wieder verfügbar: {product}",
+  "pl": "Znów dostępny: {product}",
+  "cs": "Znovu skladem: {product}"
  },
  "blocks": {
   "es": [
@@ -138,6 +140,60 @@
    {
     "type": "text",
     "html": "<p>Wir benachrichtigen Sie einmal: diese Meldung wiederholt sich nicht.</p>",
+    "align": "left",
+    "tone": "muted"
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Produkt jest znów dostępny",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p><b>{product}</b> wrócił do naszego katalogu. Zgodnie z Twoją prośbą dajemy znać.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Zobacz produkt",
+    "url": "{product_link}",
+    "align": "left",
+    "style": ""
+   },
+   {
+    "type": "text",
+    "html": "<p>Powiadamiamy tylko raz: ten alert się nie powtarza.</p>",
+    "align": "left",
+    "tone": "muted"
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Produkt je znovu skladem",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Produkt <b>{product}</b> je zpět v naší nabídce. Chtěli jste, abychom vám dali vědět, tak píšeme.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Zobrazit produkt",
+    "url": "{product_link}",
+    "align": "left",
+    "style": ""
+   },
+   {
+    "type": "text",
+    "html": "<p>Upozorňujeme jen jednou: tato zpráva se neopakuje.</p>",
     "align": "left",
     "tone": "muted"
    }

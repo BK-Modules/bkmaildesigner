@@ -4,7 +4,9 @@
   "en": "Import of {filename} finished",
   "fr": "Import de {filename} terminé",
   "it": "Importazione di {filename} completata",
-  "de": "Import von {filename} abgeschlossen"
+  "de": "Import von {filename} abgeschlossen",
+  "pl": "Import pliku {filename} zakończony",
+  "cs": "Import souboru {filename} dokončen"
  },
  "blocks": {
   "es": [
@@ -107,6 +109,48 @@
    {
     "type": "button",
     "text": "Zum Back-Office",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Import został zakończony",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Zakończył się import pliku <b>{filename}</b>. Zanim zaufasz katalogowi, sprawdź wynik w panelu administracyjnym.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Przejdź do panelu administracyjnego",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Import je dokončený",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Import souboru <b>{filename}</b> skončil. Než se na katalog spolehnete, zkontrolujte výsledek v administraci.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Přejít do administrace",
     "url": "{shop_url}",
     "align": "left",
     "style": ""

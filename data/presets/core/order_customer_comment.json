@@ -4,7 +4,9 @@
   "en": "Message from {firstname} about order {order_name}",
   "fr": "Message de {firstname} au sujet de la commande {order_name}",
   "it": "Messaggio di {firstname} sull'ordine {order_name}",
-  "de": "Nachricht von {firstname} zur Bestellung {order_name}"
+  "de": "Nachricht von {firstname} zur Bestellung {order_name}",
+  "pl": "Wiadomość od: {firstname}, zamówienie {order_name}",
+  "cs": "Zpráva od: {firstname}, objednávka {order_name}"
  },
  "blocks": {
   "es": [
@@ -132,6 +134,58 @@
    {
     "type": "button",
     "text": "Bestellung öffnen",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Klient napisał w sprawie zamówienia",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Wiadomość od: <b>{firstname} {lastname}</b> ({email}) w sprawie zamówienia <b>{order_name}</b>.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p>{message}</p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Otwórz zamówienie",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Zákazník napsal ohledně své objednávky",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Zpráva od: <b>{firstname} {lastname}</b> ({email}) k objednávce <b>{order_name}</b>.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p>{message}</p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Otevřít objednávku",
     "url": "{shop_url}",
     "align": "left",
     "style": ""

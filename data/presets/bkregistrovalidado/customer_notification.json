@@ -4,7 +4,9 @@
   "en": "Your business account is under review",
   "fr": "Votre compte professionnel est en cours de validation",
   "it": "Il tuo account professionale è in verifica",
-  "de": "Ihr Geschäftskonto wird geprüft"
+  "de": "Ihr Geschäftskonto wird geprüft",
+  "pl": "Twoje konto biznesowe jest sprawdzane",
+  "cs": "Váš firemní účet se ověřuje"
  },
  "blocks": {
   "es": [
@@ -137,6 +139,60 @@
    {
     "type": "button",
     "text": "Zum Shop",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Cześć {firstname},",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Otrzymaliśmy Twoją rejestrację jako klienta biznesowego w sklepie {shop_name}. Sprawdza ją człowiek, więc może to potrwać kilka godzin.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "text",
+    "html": "<p>Napiszemy, gdy tylko konto zostanie zatwierdzone. Do tego czasu ceny dla firm nie są widoczne.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Przejdź do sklepu",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Dobrý den, {firstname},",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>přijali jsme vaši registraci firemního zákazníka v obchodě {shop_name}. Kontroluje ji člověk, takže to může trvat několik hodin.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "text",
+    "html": "<p>Napíšeme vám, jakmile bude účet schválený. Do té doby neuvidíte firemní ceny.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Přejít do obchodu",
     "url": "{shop_url}",
     "align": "left",
     "style": ""

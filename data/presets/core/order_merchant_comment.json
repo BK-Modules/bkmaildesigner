@@ -4,7 +4,9 @@
   "en": "A message about your order {order_name}",
   "fr": "Un message concernant votre commande {order_name}",
   "it": "Un messaggio sul tuo ordine {order_name}",
-  "de": "Eine Nachricht zu Ihrer Bestellung {order_name}"
+  "de": "Eine Nachricht zu Ihrer Bestellung {order_name}",
+  "pl": "Wiadomość o Twoim zamówieniu {order_name}",
+  "cs": "Zpráva k vaší objednávce {order_name}"
  },
  "blocks": {
   "es": [
@@ -132,6 +134,58 @@
    {
     "type": "button",
     "text": "Bestellung ansehen",
+    "url": "{history_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Cześć {firstname},",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Mamy nowe informacje o Twoim zamówieniu <b>{order_name}</b>:</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p>{message}</p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Zobacz moje zamówienie",
+    "url": "{history_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Dobrý den, {firstname},",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Máme novinky k vaší objednávce <b>{order_name}</b>:</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p>{message}</p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Zobrazit moji objednávku",
     "url": "{history_url}",
     "align": "left",
     "style": ""

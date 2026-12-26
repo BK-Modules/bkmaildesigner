@@ -4,7 +4,9 @@
   "en": "Return for order {order_name}",
   "fr": "Retour pour la commande {order_name}",
   "it": "Reso per l'ordine {order_name}",
-  "de": "Rücksendung zur Bestellung {order_name}"
+  "de": "Rücksendung zur Bestellung {order_name}",
+  "pl": "Zwrot do zamówienia {order_name}",
+  "cs": "Vrácení k objednávce {order_name}"
  },
  "blocks": {
   "es": [
@@ -167,6 +169,72 @@
    {
     "type": "button",
     "text": "Bestellung öffnen",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Nowa prośba o zwrot",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>{firstname} {lastname} chce zwrócić produkty z zamówienia <b>{order_name}</b>.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "order",
+    "source": "items",
+    "discount_source": "discounts",
+    "totals": false,
+    "labels": {}
+   },
+   {
+    "type": "box",
+    "html": "<p>{message}</p>",
+    "tone": "neutral"
+   },
+   {
+    "type": "button",
+    "text": "Otwórz zamówienie",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Nová žádost o vrácení",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>{firstname} {lastname} chce vrátit produkty z objednávky <b>{order_name}</b>.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "order",
+    "source": "items",
+    "discount_source": "discounts",
+    "totals": false,
+    "labels": {}
+   },
+   {
+    "type": "box",
+    "html": "<p>{message}</p>",
+    "tone": "neutral"
+   },
+   {
+    "type": "button",
+    "text": "Otevřít objednávku",
     "url": "{shop_url}",
     "align": "left",
     "style": ""

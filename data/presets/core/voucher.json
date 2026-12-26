@@ -4,7 +4,9 @@
   "en": "A {voucher_amount} voucher for order {order_name}",
   "fr": "Bon de {voucher_amount} pour la commande {order_name}",
   "it": "Buono di {voucher_amount} per l'ordine {order_name}",
-  "de": "Gutschein über {voucher_amount} für Bestellung {order_name}"
+  "de": "Gutschein über {voucher_amount} für Bestellung {order_name}",
+  "pl": "Kupon rabatowy {voucher_amount} do zamówienia {order_name}",
+  "cs": "Slevová poukázka {voucher_amount} k objednávce {order_name}"
  },
  "blocks": {
   "es": [
@@ -132,6 +134,58 @@
    {
     "type": "button",
     "text": "Zum Shop",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Masz kupon rabatowy, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Do zamówienia <b>{order_name}</b> wystawiliśmy kupon rabatowy o wartości <b>{voucher_amount}</b>.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p><b>{voucher_num}</b></p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Przejdź do sklepu",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Máte slevovou poukázku, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>K objednávce <b>{order_name}</b> jsme vám vystavili slevovou poukázku v hodnotě <b>{voucher_amount}</b>.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p><b>{voucher_num}</b></p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Přejít do obchodu",
     "url": "{shop_url}",
     "align": "left",
     "style": ""

@@ -4,7 +4,9 @@
   "en": "Order {order_name} cancelled",
   "fr": "Commande {order_name} annulée",
   "it": "Ordine {order_name} annullato",
-  "de": "Bestellung {order_name} storniert"
+  "de": "Bestellung {order_name} storniert",
+  "pl": "Zamówienie {order_name} anulowane",
+  "cs": "Objednávka {order_name} zrušena"
  },
  "blocks": {
   "es": [
@@ -107,6 +109,48 @@
    {
     "type": "button",
     "text": "Zu meinem Konto",
+    "url": "{history_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Anulowaliśmy Twoje zamówienie, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Zamówienie <b>{order_name}</b> zostało anulowane. Jeśli płatność doszła do skutku, zwrócimy ją tą samą metodą.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Przejdź do mojego konta",
+    "url": "{history_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Vaši objednávku jsme zrušili, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Objednávka <b>{order_name}</b> byla zrušena. Pokud platba proběhla, vrátíme ji stejným způsobem.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Přejít do mého účtu",
     "url": "{history_url}",
     "align": "left",
     "style": ""

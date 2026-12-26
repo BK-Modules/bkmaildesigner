@@ -4,7 +4,9 @@
   "en": "Your downloads for order {order_name}",
   "fr": "Vos téléchargements pour la commande {order_name}",
   "it": "I tuoi download per l'ordine {order_name}",
-  "de": "Ihre Downloads zur Bestellung {order_name}"
+  "de": "Ihre Downloads zur Bestellung {order_name}",
+  "pl": "Pliki do pobrania z zamówienia {order_name}",
+  "cs": "Soubory ke stažení k objednávce {order_name}"
  },
  "blocks": {
   "es": [
@@ -107,6 +109,48 @@
    {
     "type": "button",
     "text": "Zu meinen Downloads",
+    "url": "{my_account_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Twoje produkty są gotowe, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Produkty cyfrowe z zamówienia <b>{order_name}</b> czekają na Twoim koncie.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Przejdź do plików do pobrania",
+    "url": "{my_account_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Vaše produkty jsou připravené, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Digitální produkty z objednávky <b>{order_name}</b> na vás čekají ve vašem účtu.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Přejít k souborům ke stažení",
     "url": "{my_account_url}",
     "align": "left",
     "style": ""

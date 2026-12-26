@@ -4,7 +4,9 @@
   "en": "Out of stock in order {order_name}",
   "fr": "Rupture de stock sur la commande {order_name}",
   "it": "Esaurito nell'ordine {order_name}",
-  "de": "Nicht auf Lager in Bestellung {order_name}"
+  "de": "Nicht auf Lager in Bestellung {order_name}",
+  "pl": "Brak towaru w zamówieniu {order_name}",
+  "cs": "Chybějící zboží v objednávce {order_name}"
  },
  "blocks": {
   "es": [
@@ -107,6 +109,48 @@
    {
     "type": "button",
     "text": "Bestellung öffnen",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "W zamówieniu jest produkt, którego nie masz",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Zamówienie <b>{order_name}</b> ({firstname} {lastname}) zawiera produkt, którego nie ma w magazynie. Sprawdź je przed przygotowaniem.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Otwórz zamówienie",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "V objednávce je produkt, který nemáte skladem",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Objednávka <b>{order_name}</b> ({firstname} {lastname}) obsahuje produkt, který není skladem. Než ji připravíte, zkontrolujte ji.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Otevřít objednávku",
     "url": "{shop_url}",
     "align": "left",
     "style": ""

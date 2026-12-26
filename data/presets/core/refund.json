@@ -4,7 +4,9 @@
   "en": "Refund for order {order_name}",
   "fr": "Remboursement de la commande {order_name}",
   "it": "Rimborso dell'ordine {order_name}",
-  "de": "Erstattung für Bestellung {order_name}"
+  "de": "Erstattung für Bestellung {order_name}",
+  "pl": "Zwrot pieniędzy za zamówienie {order_name}",
+  "cs": "Vrácení peněz za objednávku {order_name}"
  },
  "blocks": {
   "es": [
@@ -107,6 +109,48 @@
    {
     "type": "button",
     "text": "Bestellung ansehen",
+    "url": "{history_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Zleciliśmy zwrot pieniędzy, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Zwrot pieniędzy za zamówienie <b>{order_name}</b> jest w drodze. Zależnie od banku może pojawić się na koncie dopiero po kilku dniach.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Zobacz moje zamówienie",
+    "url": "{history_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Peníze jsme vám poslali zpět, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Peníze za objednávku <b>{order_name}</b> jsou na cestě. Podle vaší banky může trvat několik dní, než se na účtu objeví.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Zobrazit moji objednávku",
     "url": "{history_url}",
     "align": "left",
     "style": ""

@@ -4,7 +4,9 @@
   "en": "Your account at {shop_name} is active",
   "fr": "Votre compte chez {shop_name} est actif",
   "it": "Il tuo account su {shop_name} è attivo",
-  "de": "Ihr Konto bei {shop_name} ist aktiv"
+  "de": "Ihr Konto bei {shop_name} ist aktiv",
+  "pl": "Twoje konto w sklepie {shop_name} jest aktywne",
+  "cs": "Váš účet v obchodě {shop_name} je aktivní"
  },
  "blocks": {
   "es": [
@@ -163,6 +165,70 @@
    {
     "type": "text",
     "html": "<p>Wenn Sie Ihr Passwort vergessen haben, können Sie es über die Anmeldeseite ändern.</p>",
+    "align": "left",
+    "tone": "muted"
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Cześć {firstname},",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Zamieniliśmy Twój zakup jako gość na pełne konto. Możesz już zalogować się swoim adresem e-mail i zobaczyć całą historię.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p><b>Twój e-mail do logowania:</b> {email}</p>",
+    "tone": "neutral"
+   },
+   {
+    "type": "button",
+    "text": "Przejdź do mojego konta",
+    "url": "{my_account_url}",
+    "align": "left",
+    "style": ""
+   },
+   {
+    "type": "text",
+    "html": "<p>Jeśli nie pamiętasz hasła, możesz je zmienić na stronie logowania.</p>",
+    "align": "left",
+    "tone": "muted"
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Dobrý den, {firstname},",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Z vašeho nákupu bez registrace jsme vytvořili plnohodnotný účet. Teď se můžete přihlásit svým e-mailem a uvidíte celou historii.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p><b>Váš přihlašovací e-mail:</b> {email}</p>",
+    "tone": "neutral"
+   },
+   {
+    "type": "button",
+    "text": "Přejít do mého účtu",
+    "url": "{my_account_url}",
+    "align": "left",
+    "style": ""
+   },
+   {
+    "type": "text",
+    "html": "<p>Pokud si heslo nepamatujete, můžete si ho změnit na přihlašovací stránce.</p>",
     "align": "left",
     "tone": "muted"
    }

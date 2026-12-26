@@ -5,14 +5,18 @@
   "es": "Aviso",
   "fr": "Reçu",
   "it": "Ricevuta",
-  "de": "Beleg"
+  "de": "Beleg",
+  "pl": "Paragon",
+  "cs": "Účtenka"
  },
  "description": {
   "en": "Narrow, tight, monospaced headings and striped lines. Reads like a delivery note, not like an advert.",
   "es": "Estrecho, apretado, titulares monoespaciados y líneas rayadas. Se lee como un albarán, no como un anuncio.",
   "fr": "Étroit, serré, titres à chasse fixe et lignes zébrées. Se lit comme un bon de livraison, pas comme une publicité.",
   "it": "Stretto, compatto, titoli monospaziati e righe zebrate. Si legge come una bolla, non come una pubblicità.",
-  "de": "Schmal, kompakt, Monospace-Überschriften und gestreifte Zeilen. Liest sich wie ein Lieferschein, nicht wie Werbung."
+  "de": "Schmal, kompakt, Monospace-Überschriften und gestreifte Zeilen. Liest sich wie ein Lieferschein, nicht wie Werbung.",
+  "pl": "Wąski, zwarty, z tytułami czcionką o stałej szerokości i naprzemiennym tłem pozycji. Czyta się go jak dowód dostawy, a nie jak reklamę.",
+  "cs": "Úzký, úsporný, s nadpisy neproporcionálním písmem a střídavým pozadím řádků. Čte se jako dodací list, ne jako reklama."
  },
  "settings": {
   "width": 520,

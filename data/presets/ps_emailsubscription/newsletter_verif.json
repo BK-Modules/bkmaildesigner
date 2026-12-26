@@ -4,7 +4,9 @@
   "en": "Confirm your subscription",
   "fr": "Confirmez votre inscription",
   "it": "Conferma la tua iscrizione",
-  "de": "Bestätigen Sie Ihre Anmeldung"
+  "de": "Bestätigen Sie Ihre Anmeldung",
+  "pl": "Potwierdź subskrypcję",
+  "cs": "Potvrďte odběr novinek"
  },
  "blocks": {
   "es": [
@@ -138,6 +140,60 @@
    {
     "type": "text",
     "html": "<p>Falls Sie das nicht waren, tun Sie nichts: ohne diese Bestätigung schreiben wir Ihnen nicht.</p>",
+    "align": "left",
+    "tone": "muted"
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Jedno kliknięcie i gotowe",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Aby dokończyć zapis na newsletter sklepu {shop_name}, potwierdź swój adres e-mail.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Potwierdź moją subskrypcję",
+    "url": "{verif_url}",
+    "align": "left",
+    "style": ""
+   },
+   {
+    "type": "text",
+    "html": "<p>Jeśli to nie Ty, nic nie rób: bez tego potwierdzenia nie będziemy do Ciebie pisać.</p>",
+    "align": "left",
+    "tone": "muted"
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Jedno kliknutí a je to",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Přihlášení k odběru novinek z obchodu {shop_name} dokončíte potvrzením své e-mailové adresy.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Potvrdit odběr",
+    "url": "{verif_url}",
+    "align": "left",
+    "style": ""
+   },
+   {
+    "type": "text",
+    "html": "<p>Pokud jste to nebyli vy, nic nedělejte: bez tohoto potvrzení vám psát nebudeme.</p>",
     "align": "left",
     "tone": "muted"
    }

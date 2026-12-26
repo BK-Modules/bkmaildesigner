@@ -4,7 +4,9 @@
   "en": "Order {order_name} changed",
   "fr": "Commande {order_name} modifiée",
   "it": "Ordine {order_name} modificato",
-  "de": "Bestellung {order_name} geändert"
+  "de": "Bestellung {order_name} geändert",
+  "pl": "Zamówienie {order_name} zmienione",
+  "cs": "Objednávka {order_name} změněna"
  },
  "blocks": {
   "es": [
@@ -107,6 +109,48 @@
    {
     "type": "button",
     "text": "Bestellung öffnen",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Klient zmienił swoje zamówienie",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Zmieniono zamówienie <b>{order_name}</b>. Klient: {firstname} {lastname}. Sprawdź je przed przygotowaniem.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Otwórz zamówienie",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Zákazník změnil svou objednávku",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Objednávka <b>{order_name}</b> se změnila. Zákazník: {firstname} {lastname}. Než ji připravíte, zkontrolujte ji.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Otevřít objednávku",
     "url": "{shop_url}",
     "align": "left",
     "style": ""

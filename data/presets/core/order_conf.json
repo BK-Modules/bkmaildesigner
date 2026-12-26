@@ -4,7 +4,9 @@
   "en": "Order {order_name} confirmed",
   "fr": "Commande {order_name} confirmée",
   "it": "Ordine {order_name} confermato",
-  "de": "Bestellung {order_name} bestätigt"
+  "de": "Bestellung {order_name} bestätigt",
+  "pl": "Zamówienie {order_name} potwierdzone",
+  "cs": "Objednávka {order_name} potvrzena"
  },
  "blocks": {
   "es": [
@@ -377,6 +379,156 @@
    {
     "type": "text",
     "html": "<p>Stimmt etwas nicht? Antworten Sie in den nächsten Stunden, wir ändern es vor dem Versand.</p>",
+    "align": "left",
+    "tone": "muted",
+    "pad_top": 14
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Dziękujemy za zamówienie, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Mamy je. Zachowaj tę wiadomość: to Twoje potwierdzenie.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p><b>Zamówienie</b> {order_name} &nbsp;·&nbsp; <b>Data</b> {date}<br><b>Płatność</b> {payment} &nbsp;·&nbsp; <b>Przewoźnik</b> {carrier}</p>",
+    "tone": "primary",
+    "align": "left"
+   },
+   {
+    "type": "heading",
+    "text": "Twoje produkty",
+    "size": "h2",
+    "align": "left",
+    "pad_top": 10
+   },
+   {
+    "type": "order",
+    "source": "products",
+    "discount_source": "discounts",
+    "totals": true,
+    "labels": {},
+    "layout": "",
+    "show_image": 1,
+    "show_reference": "",
+    "show_options": "",
+    "show_unit": "",
+    "image_size": 0,
+    "totals_mode": {
+     "subtotal": "always",
+     "shipping": "always",
+     "discounts": "auto",
+     "tax": "auto",
+     "total_paid": "always"
+    }
+   },
+   {
+    "type": "button",
+    "text": "Zobacz moje zamówienie",
+    "url": "{history_url}",
+    "align": "left",
+    "style": ""
+   },
+   {
+    "type": "divider",
+    "style": "solid"
+   },
+   {
+    "type": "heading",
+    "text": "Adres dostawy",
+    "size": "h2",
+    "align": "left"
+   },
+   {
+    "type": "addresses",
+    "labels": {}
+   },
+   {
+    "type": "text",
+    "html": "<p>Coś się nie zgadza? Odpowiedz na tę wiadomość w ciągu najbliższych godzin, a zmienimy to przed wysyłką.</p>",
+    "align": "left",
+    "tone": "muted",
+    "pad_top": 14
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Děkujeme za objednávku, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Máme ji. Tento e-mail si uschovejte: je to vaše potvrzení.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p><b>Objednávka</b> {order_name} &nbsp;·&nbsp; <b>Datum</b> {date}<br><b>Platba</b> {payment} &nbsp;·&nbsp; <b>Dopravce</b> {carrier}</p>",
+    "tone": "primary",
+    "align": "left"
+   },
+   {
+    "type": "heading",
+    "text": "Co jste si objednali",
+    "size": "h2",
+    "align": "left",
+    "pad_top": 10
+   },
+   {
+    "type": "order",
+    "source": "products",
+    "discount_source": "discounts",
+    "totals": true,
+    "labels": {},
+    "layout": "",
+    "show_image": 1,
+    "show_reference": "",
+    "show_options": "",
+    "show_unit": "",
+    "image_size": 0,
+    "totals_mode": {
+     "subtotal": "always",
+     "shipping": "always",
+     "discounts": "auto",
+     "tax": "auto",
+     "total_paid": "always"
+    }
+   },
+   {
+    "type": "button",
+    "text": "Zobrazit moji objednávku",
+    "url": "{history_url}",
+    "align": "left",
+    "style": ""
+   },
+   {
+    "type": "divider",
+    "style": "solid"
+   },
+   {
+    "type": "heading",
+    "text": "Kam to pošleme",
+    "size": "h2",
+    "align": "left"
+   },
+   {
+    "type": "addresses",
+    "labels": {}
+   },
+   {
+    "type": "text",
+    "html": "<p>Něco nesedí? Odpovězte na tento e-mail během několika příštích hodin a ještě před odesláním to změníme.</p>",
     "align": "left",
     "tone": "muted",
     "pad_top": 14

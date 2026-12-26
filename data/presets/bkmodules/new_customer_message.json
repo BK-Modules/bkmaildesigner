@@ -4,7 +4,9 @@
   "en": "New message from {customer_name}",
   "fr": "Nouveau message de {customer_name}",
   "it": "Nuovo messaggio da {customer_name}",
-  "de": "Neue Nachricht von {customer_name}"
+  "de": "Neue Nachricht von {customer_name}",
+  "pl": "Nowa wiadomość od: {customer_name}",
+  "cs": "Nová zpráva od: {customer_name}"
  },
  "blocks": {
   "es": [
@@ -132,6 +134,58 @@
    {
     "type": "button",
     "text": "Im Back-Office antworten",
+    "url": "{admin_link}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Nowa wiadomość do obsługi klienta",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Wiadomość od: <b>{customer_name}</b> ({customer_email}). Adresat: {contact_name}. Zamówienie: {order_reference}.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p>{message}</p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Odpowiedz w panelu administracyjnym",
+    "url": "{admin_link}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Nová zpráva pro zákaznický servis",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Zpráva od: <b>{customer_name}</b> ({customer_email}). Komu: {contact_name}. Objednávka: {order_reference}.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p>{message}</p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Odpovědět v administraci",
     "url": "{admin_link}",
     "align": "left",
     "style": ""

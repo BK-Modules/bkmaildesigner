@@ -4,7 +4,9 @@
   "en": "Reply to your message",
   "fr": "Réponse à votre message",
   "it": "Risposta al tuo messaggio",
-  "de": "Antwort auf Ihre Nachricht"
+  "de": "Antwort auf Ihre Nachricht",
+  "pl": "Odpowiedź na Twoją wiadomość",
+  "cs": "Odpověď na vaši zprávu"
  },
  "blocks": {
   "es": [
@@ -132,6 +134,58 @@
    {
     "type": "button",
     "text": "Zur Konversation",
+    "url": "{link}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Cześć {firstname},",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Oto nasza odpowiedź na Twoją wiadomość:</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p>{reply}</p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Zobacz rozmowę",
+    "url": "{link}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Dobrý den, {firstname},",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Toto je naše odpověď na zprávu, kterou jste nám poslali:</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p>{reply}</p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Zobrazit konverzaci",
     "url": "{link}",
     "align": "left",
     "style": ""

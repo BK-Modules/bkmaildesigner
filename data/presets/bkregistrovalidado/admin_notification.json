@@ -4,7 +4,9 @@
   "en": "Business registration awaiting approval",
   "fr": "Inscription professionnelle en attente de validation",
   "it": "Registrazione professionale in attesa di approvazione",
-  "de": "Gewerbliche Registrierung wartet auf Freigabe"
+  "de": "Gewerbliche Registrierung wartet auf Freigabe",
+  "pl": "Rejestracja klienta biznesowego czeka na zatwierdzenie",
+  "cs": "Registrace firemního zákazníka čeká na schválení"
  },
  "blocks": {
   "es": [
@@ -203,6 +205,88 @@
    {
     "type": "button",
     "text": "Im Back-Office prüfen",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   },
+   {
+    "type": "html",
+    "html": "{status_footer}"
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Nowa rejestracja klienta biznesowego",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "html",
+    "html": "{status_banner}"
+   },
+   {
+    "type": "text",
+    "html": "<p>Rejestracja czeka na Twoje zatwierdzenie. Oto przesłane dane.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "html",
+    "html": "{html_personales}"
+   },
+   {
+    "type": "html",
+    "html": "{html_profesional}"
+   },
+   {
+    "type": "html",
+    "html": "{html_address}"
+   },
+   {
+    "type": "button",
+    "text": "Sprawdź w panelu administracyjnym",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   },
+   {
+    "type": "html",
+    "html": "{status_footer}"
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Nová registrace firemního zákazníka",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "html",
+    "html": "{status_banner}"
+   },
+   {
+    "type": "text",
+    "html": "<p>Registrace čeká na vaše schválení. Toto jsou odeslané údaje.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "html",
+    "html": "{html_personales}"
+   },
+   {
+    "type": "html",
+    "html": "{html_profesional}"
+   },
+   {
+    "type": "html",
+    "html": "{html_address}"
+   },
+   {
+    "type": "button",
+    "text": "Zkontrolovat v administraci",
     "url": "{shop_url}",
     "align": "left",
     "style": ""

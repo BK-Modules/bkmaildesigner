@@ -888,7 +888,7 @@ class AdminBkMailDesignerController extends ModuleAdminController
         ));
         $vars = array_merge(
             BkMailDesignerVars::globals((int) $shop->id, $idLang),
-            BkMailDesignerSample::vars($names, $this->context)
+            BkMailDesignerSample::vars($names, $this->context, $idLang)
         );
         $strings = [];
         foreach ($vars as $key => $value) {
@@ -919,7 +919,7 @@ class AdminBkMailDesignerController extends ModuleAdminController
             array_keys(BkMailDesignerConfig::getCustomVars($shop->id)),
             $this->varsInBlocks($template, $idLang)
         ));
-        $vars = BkMailDesignerSample::vars($names, $this->context);
+        $vars = BkMailDesignerSample::vars($names, $this->context, $idLang);
 
         return BkMailDesignerRenderer::render([
             'layout' => $layout,
@@ -1256,7 +1256,7 @@ class AdminBkMailDesignerController extends ModuleAdminController
             array_keys(BkMailDesignerConfig::getCustomVars($shop->id)),
             $this->varsInBlocks($template, $idLang)
         ));
-        $vars = BkMailDesignerSample::vars($names, $this->context);
+        $vars = BkMailDesignerSample::vars($names, $this->context, $idLang);
         // Las globales las pone Mail::send(); pasarlas aquí pisaría el logo incrustado
         foreach (BkMailDesignerScanner::GLOBAL_VARS as $global) {
             unset($vars['{' . $global . '}']);

@@ -4,7 +4,9 @@
     "en": "{firstname}, one quick question about {product_short}",
     "fr": "{firstname}, une petite question sur {product_short}",
     "it": "{firstname}, una domanda veloce su {product_short}",
-    "de": "{firstname}, eine kurze Frage zu {product_short}"
+    "de": "{firstname}, eine kurze Frage zu {product_short}",
+    "pl": "{firstname}, jedno szybkie pytanie o {product_short}",
+    "cs": "{firstname}, jedna rychlá otázka: {product_short}"
   },
   "blocks": {
     "es": [
@@ -238,6 +240,100 @@
       {
         "type": "text",
         "html": "<p>Bestellung {order_reference} · {product_name}. Ohne Anmeldung: Über denselben Link kannst du sie ändern oder löschen.</p>",
+        "align": "left",
+        "tone": "muted"
+      }
+    ],
+    "pl": [
+      {
+        "type": "text",
+        "html": "<p>Cześć {firstname},</p>",
+        "align": "left",
+        "tone": "normal"
+      },
+      {
+        "type": "text",
+        "html": "<p>Pytam jeszcze raz i więcej nie będę: jak się sprawdza <b>{product_short}</b>?</p>",
+        "align": "left",
+        "tone": "normal"
+      },
+      {
+        "type": "text",
+        "html": "<p>Wystarczy jedna gwiazdka. A jeśli coś nie działa tak, jak powinno, odpowiedz na tę wiadomość i napisz mi o tym: to też liczy się jako opinia.</p>",
+        "align": "left",
+        "tone": "normal"
+      },
+      {
+        "type": "html",
+        "html": "<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" align=\"center\" style=\"margin:0 auto;\"><tr><td style=\"padding:0 4px;\"><a href=\"{review_url_1}\" style=\"color:#d9910f;font-size:34px;line-height:1;text-decoration:none;\">&#9733;</a></td><td style=\"padding:0 4px;\"><a href=\"{review_url_2}\" style=\"color:#d9910f;font-size:34px;line-height:1;text-decoration:none;\">&#9733;</a></td><td style=\"padding:0 4px;\"><a href=\"{review_url_3}\" style=\"color:#d9910f;font-size:34px;line-height:1;text-decoration:none;\">&#9733;</a></td><td style=\"padding:0 4px;\"><a href=\"{review_url_4}\" style=\"color:#d9910f;font-size:34px;line-height:1;text-decoration:none;\">&#9733;</a></td><td style=\"padding:0 4px;\"><a href=\"{review_url_5}\" style=\"color:#d9910f;font-size:34px;line-height:1;text-decoration:none;\">&#9733;</a></td></tr><tr><td colspan=\"5\" align=\"center\" style=\"padding-top:8px;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#8a99a6;\">Kliknij gwiazdkę, a ocena zostanie wysłana</td></tr></table>"
+      },
+      {
+        "type": "button",
+        "text": "Napisz opinię",
+        "url": "{review_url}",
+        "align": "center"
+      },
+      {
+        "type": "box",
+        "html": "<p>{review_gift}</p>",
+        "tone": "neutral"
+      },
+      {
+        "type": "text",
+        "html": "<p>Pozdrawiam,<br><b>{signer}</b><br>BK Modules</p>",
+        "align": "left",
+        "tone": "normal"
+      },
+      {
+        "type": "text",
+        "html": "<p>Zamówienie {order_reference} · {product_name}. Bez logowania: opinię możesz zmienić lub usunąć przez ten sam link.</p>",
+        "align": "left",
+        "tone": "muted"
+      }
+    ],
+    "cs": [
+      {
+        "type": "text",
+        "html": "<p>Dobrý den, {firstname},</p>",
+        "align": "left",
+        "tone": "normal"
+      },
+      {
+        "type": "text",
+        "html": "<p>ptám se ještě jednou a pak už vás nechám být: jak se osvědčil modul <b>{product_short}</b>?</p>",
+        "align": "left",
+        "tone": "normal"
+      },
+      {
+        "type": "text",
+        "html": "<p>Stačí jedna hvězdička. A pokud něco nefunguje, jak jste čekali, odpovězte na tento e-mail a napište mi to: i to se počítá jako recenze.</p>",
+        "align": "left",
+        "tone": "normal"
+      },
+      {
+        "type": "html",
+        "html": "<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" align=\"center\" style=\"margin:0 auto;\"><tr><td style=\"padding:0 4px;\"><a href=\"{review_url_1}\" style=\"color:#d9910f;font-size:34px;line-height:1;text-decoration:none;\">&#9733;</a></td><td style=\"padding:0 4px;\"><a href=\"{review_url_2}\" style=\"color:#d9910f;font-size:34px;line-height:1;text-decoration:none;\">&#9733;</a></td><td style=\"padding:0 4px;\"><a href=\"{review_url_3}\" style=\"color:#d9910f;font-size:34px;line-height:1;text-decoration:none;\">&#9733;</a></td><td style=\"padding:0 4px;\"><a href=\"{review_url_4}\" style=\"color:#d9910f;font-size:34px;line-height:1;text-decoration:none;\">&#9733;</a></td><td style=\"padding:0 4px;\"><a href=\"{review_url_5}\" style=\"color:#d9910f;font-size:34px;line-height:1;text-decoration:none;\">&#9733;</a></td></tr><tr><td colspan=\"5\" align=\"center\" style=\"padding-top:8px;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#8a99a6;\">Klepněte na hvězdičku a hodnocení se odešle</td></tr></table>"
+      },
+      {
+        "type": "button",
+        "text": "Napsat recenzi",
+        "url": "{review_url}",
+        "align": "center"
+      },
+      {
+        "type": "box",
+        "html": "<p>{review_gift}</p>",
+        "tone": "neutral"
+      },
+      {
+        "type": "text",
+        "html": "<p>S pozdravem<br><b>{signer}</b><br>BK Modules</p>",
+        "align": "left",
+        "tone": "normal"
+      },
+      {
+        "type": "text",
+        "html": "<p>Objednávka {order_reference} · {product_name}. Bez přihlášení: recenzi můžete změnit nebo odstranit přes stejný odkaz.</p>",
         "align": "left",
         "tone": "muted"
       }

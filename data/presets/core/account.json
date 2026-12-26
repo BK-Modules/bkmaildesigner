@@ -4,7 +4,9 @@
   "en": "You are in at {shop_name}",
   "fr": "Vous êtes inscrit chez {shop_name}",
   "it": "Sei dentro in {shop_name}",
-  "de": "Sie sind bei {shop_name} dabei"
+  "de": "Sie sind bei {shop_name} dabei",
+  "pl": "Twoje konto w sklepie {shop_name} jest gotowe",
+  "cs": "Váš účet v obchodě {shop_name} je připravený"
  },
  "blocks": {
   "es": [
@@ -187,6 +189,80 @@
    {
     "type": "text",
     "html": "<p>Waren Sie das nicht? Sagen Sie uns Bescheid, wir löschen es.</p>",
+    "align": "center",
+    "tone": "muted",
+    "pad_top": 22
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Konto gotowe, {firstname}",
+    "size": "h1",
+    "align": "center",
+    "pad_top": 18
+   },
+   {
+    "type": "text",
+    "html": "<p>Twoje konto w sklepie {shop_name} jest gotowe. Zapamiętaj ten adres: nim się logujesz.</p>",
+    "align": "center",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p><b>{email}</b></p>",
+    "tone": "neutral",
+    "align": "center",
+    "pad_top": 6
+   },
+   {
+    "type": "button",
+    "text": "Przejdź do mojego konta",
+    "url": "{my_account_url}",
+    "align": "center",
+    "pad_top": 8,
+    "style": ""
+   },
+   {
+    "type": "text",
+    "html": "<p>To nie Ty? Napisz do nas, a usuniemy konto.</p>",
+    "align": "center",
+    "tone": "muted",
+    "pad_top": 22
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Účet je připravený, {firstname}",
+    "size": "h1",
+    "align": "center",
+    "pad_top": 18
+   },
+   {
+    "type": "text",
+    "html": "<p>Váš účet v obchodě {shop_name} je připravený. Tuto adresu si zapamatujte: přihlašujete se s ní.</p>",
+    "align": "center",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p><b>{email}</b></p>",
+    "tone": "neutral",
+    "align": "center",
+    "pad_top": 6
+   },
+   {
+    "type": "button",
+    "text": "Přejít do mého účtu",
+    "url": "{my_account_url}",
+    "align": "center",
+    "pad_top": 8,
+    "style": ""
+   },
+   {
+    "type": "text",
+    "html": "<p>Nebyli jste to vy? Napište nám a účet smažeme.</p>",
     "align": "center",
     "tone": "muted",
     "pad_top": 22

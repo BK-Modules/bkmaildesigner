@@ -5,14 +5,18 @@
   "es": "Editorial",
   "fr": "Éditorial",
   "it": "Editoriale",
-  "de": "Redaktionell"
+  "de": "Redaktionell",
+  "pl": "Redakcyjny",
+  "cs": "Redakční"
  },
  "description": {
   "en": "Palatino headings at 32 px on white, long measure, an outlined button and a large product photo. For shops that write.",
   "es": "Titulares Palatino a 32 px sobre blanco, línea larga, botón con borde y foto grande de producto. Para tiendas que escriben.",
   "fr": "Titres Palatino en 32 px sur blanc, longue justification, bouton contour et grande photo produit. Pour les boutiques qui écrivent.",
   "it": "Titoli Palatino a 32 px su bianco, riga lunga, pulsante contornato e foto prodotto grande. Per negozi che scrivono.",
-  "de": "Palatino-Überschriften mit 32 px auf Weiß, lange Zeile, umrandeter Button und großes Produktfoto. Für Shops, die schreiben."
+  "de": "Palatino-Überschriften mit 32 px auf Weiß, lange Zeile, umrandeter Button und großes Produktfoto. Für Shops, die schreiben.",
+  "pl": "Tytuły czcionką Palatino 32 px na białym tle, długi wiersz, przycisk z obramowaniem i duże zdjęcie produktu. Dla sklepów, które piszą.",
+  "cs": "Nadpisy písmem Palatino 32 px na bílém pozadí, dlouhý řádek, tlačítko s obrysem a velká fotka produktu. Pro obchody, které píšou."
  },
  "settings": {
   "width": 640,

@@ -4,7 +4,9 @@
   "en": "Your welcome discount",
   "fr": "Votre remise de bienvenue",
   "it": "Il tuo sconto di benvenuto",
-  "de": "Ihr Willkommensrabatt"
+  "de": "Ihr Willkommensrabatt",
+  "pl": "Twój rabat powitalny",
+  "cs": "Vaše uvítací sleva"
  },
  "blocks": {
   "es": [
@@ -132,6 +134,58 @@
    {
     "type": "button",
     "text": "Zum Shop",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Witaj, oto Twój rabat",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Dziękujemy za zapis na newsletter sklepu {shop_name}. Użyj tego kodu przy następnych zakupach:</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p><b>{discount}</b></p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Przejdź do sklepu",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Vítejte, tady je vaše sleva",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Děkujeme za přihlášení k odběru novinek z obchodu {shop_name}. Použijte tento kód při příštím nákupu:</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p><b>{discount}</b></p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Přejít do obchodu",
     "url": "{shop_url}",
     "align": "left",
     "style": ""

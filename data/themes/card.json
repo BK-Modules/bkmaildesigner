@@ -5,14 +5,18 @@
   "es": "Boutique",
   "fr": "Boutique",
   "it": "Boutique",
-  "de": "Boutique"
+  "de": "Boutique",
+  "pl": "Butikowy",
+  "cs": "Butikový"
  },
  "description": {
   "en": "A rounded card on warm sand, Verdana for reading, a clay pill button across the width and every product in its own box with a photo.",
   "es": "Tarjeta redondeada sobre arena cálida, Verdana para leer, botón de píldora en terracota a todo el ancho y cada producto en su caja con foto.",
   "fr": "Carte arrondie sur sable chaud, Verdana pour la lecture, bouton pilule terre cuite pleine largeur et chaque produit dans son encadré avec photo.",
   "it": "Scheda arrotondata su sabbia calda, Verdana per la lettura, pulsante a pillola terracotta a tutta larghezza e ogni prodotto nel suo riquadro con foto.",
-  "de": "Abgerundete Karte auf warmem Sand, Verdana zum Lesen, ein Pillen-Button in Terrakotta über die volle Breite und jedes Produkt im eigenen Kasten mit Foto."
+  "de": "Abgerundete Karte auf warmem Sand, Verdana zum Lesen, ein Pillen-Button in Terrakotta über die volle Breite und jedes Produkt im eigenen Kasten mit Foto.",
+  "pl": "Zaokrąglona karta na tle w kolorze ciepłego piasku, tekst czcionką Verdana, zaokrąglony przycisk w kolorze terakoty na całą szerokość i każdy produkt we własnej ramce ze zdjęciem.",
+  "cs": "Zaoblená karta na pozadí v barvě teplého písku, text písmem Verdana, zaoblené terakotové tlačítko na celou šířku a každý produkt ve vlastním rámečku s fotkou."
  },
  "settings": {
   "width": 560,

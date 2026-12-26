@@ -4,7 +4,9 @@
   "en": "How to pay order {order_name}",
   "fr": "Comment payer la commande {order_name}",
   "it": "Come pagare l'ordine {order_name}",
-  "de": "So bezahlen Sie Bestellung {order_name}"
+  "de": "So bezahlen Sie Bestellung {order_name}",
+  "pl": "Jak zapłacić za zamówienie {order_name}",
+  "cs": "Jak zaplatit objednávku {order_name}"
  },
  "blocks": {
   "es": [
@@ -162,6 +164,70 @@
    {
     "type": "button",
     "text": "Bestellung ansehen",
+    "url": "{history_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Został już tylko czek, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Twoje zamówienie <b>{order_name}</b> jest zarezerwowane. Aby je potwierdzić, wyślij czek na kwotę <b>{total_paid}</b> wystawiony na:</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p><b>{check_name}</b><br>{check_address_html}</p>",
+    "tone": "primary"
+   },
+   {
+    "type": "text",
+    "html": "<p>Gdy tylko czek dotrze, przygotujemy zamówienie.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Zobacz moje zamówienie",
+    "url": "{history_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Zbývá už jen šek, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Vaše objednávka <b>{order_name}</b> je rezervovaná. Potvrdíte ji zasláním šeku na částku <b>{total_paid}</b> vystaveného na:</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p><b>{check_name}</b><br>{check_address_html}</p>",
+    "tone": "primary"
+   },
+   {
+    "type": "text",
+    "html": "<p>Jakmile šek dorazí, objednávku připravíme.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Zobrazit moji objednávku",
     "url": "{history_url}",
     "align": "left",
     "style": ""

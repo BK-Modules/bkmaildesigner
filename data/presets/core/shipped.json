@@ -4,7 +4,9 @@
   "en": "Your order {order_name} is on its way",
   "fr": "Votre commande {order_name} est en route",
   "it": "Il tuo ordine {order_name} è in viaggio",
-  "de": "Ihre Bestellung {order_name} ist unterwegs"
+  "de": "Ihre Bestellung {order_name} ist unterwegs",
+  "pl": "Twoje zamówienie {order_name} jest w drodze",
+  "cs": "Vaše objednávka {order_name} je na cestě"
  },
  "blocks": {
   "es": [
@@ -188,6 +190,80 @@
    {
     "type": "text",
     "html": "<p>Diese E-Mail ist die Versandmitteilung. Die Verfolgung startet einige Stunden später, sobald der Versanddienst sie registriert.</p>",
+    "align": "center",
+    "tone": "muted"
+   }
+  ],
+  "pl": [
+   {
+    "type": "hero",
+    "src": "",
+    "url": "",
+    "heading": "Już jest w drodze",
+    "html": "<p>Zamówienie {order_name} opuściło nasz magazyn.</p>",
+    "btn_text": "Śledź moje zamówienie",
+    "btn_url": "{history_url}",
+    "align": "center",
+    "height": 0,
+    "veil": 0,
+    "color": "",
+    "bleed": 1
+   },
+   {
+    "type": "columns",
+    "count": "2",
+    "left": "<p><b>Dostaniesz wiadomość wcześniej</b><br>Przewoźnik napisze lub zadzwoni przed dostawą.</p>",
+    "right": "<p><b>Nie będzie Cię na miejscu?</b><br>Odpowiedz na tę wiadomość, a przełożymy dostawę na inny dzień.</p>",
+    "third": "",
+    "ratio": "50",
+    "align": "left",
+    "valign": "top",
+    "pad_top": 22
+   },
+   {
+    "type": "divider",
+    "style": "solid"
+   },
+   {
+    "type": "text",
+    "html": "<p>Ten e-mail to potwierdzenie wysyłki. Śledzenie zacznie działać kilka godzin później, gdy przewoźnik zarejestruje paczkę.</p>",
+    "align": "center",
+    "tone": "muted"
+   }
+  ],
+  "cs": [
+   {
+    "type": "hero",
+    "src": "",
+    "url": "",
+    "heading": "Už je na cestě",
+    "html": "<p>Objednávka {order_name} opustila náš sklad.</p>",
+    "btn_text": "Sledovat objednávku",
+    "btn_url": "{history_url}",
+    "align": "center",
+    "height": 0,
+    "veil": 0,
+    "color": "",
+    "bleed": 1
+   },
+   {
+    "type": "columns",
+    "count": "2",
+    "left": "<p><b>Dostanete zprávu předem</b><br>Dopravce před doručením napíše nebo zavolá.</p>",
+    "right": "<p><b>Nebudete na místě?</b><br>Odpovězte na tento e-mail a přesuneme doručení na jiný den.</p>",
+    "third": "",
+    "ratio": "50",
+    "align": "left",
+    "valign": "top",
+    "pad_top": 22
+   },
+   {
+    "type": "divider",
+    "style": "solid"
+   },
+   {
+    "type": "text",
+    "html": "<p>Tento e-mail je oznámení o odeslání. Sledování začne fungovat o několik hodin později, až dopravce zásilku zaeviduje.</p>",
     "align": "center",
     "tone": "muted"
    }

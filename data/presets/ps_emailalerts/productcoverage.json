@@ -4,7 +4,9 @@
   "en": "Low stock coverage",
   "fr": "Couverture de stock faible",
   "it": "Copertura di stock bassa",
-  "de": "Geringe Lagerreichweite"
+  "de": "Geringe Lagerreichweite",
+  "pl": "Niski zapas w magazynie",
+  "cs": "Nízká zásoba"
  },
  "blocks": {
   "es": [
@@ -102,6 +104,46 @@
    {
     "type": "button",
     "text": "Zum Katalog",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Zapas się kończy",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "box",
+    "html": "<p>Liczba dni, na które wystarczy zapasu, spadła do <b>{current_coverage}</b>, poniżej progu {warning_coverage}. Czas uzupełnić magazyn.</p>",
+    "tone": "warning"
+   },
+   {
+    "type": "button",
+    "text": "Przejdź do katalogu",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Zásoby docházejí",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "box",
+    "html": "<p>Počet dní, na které zásoba vystačí, klesl na <b>{current_coverage}</b>, pod hranici {warning_coverage}. Je čas doplnit sklad.</p>",
+    "tone": "warning"
+   },
+   {
+    "type": "button",
+    "text": "Přejít do katalogu",
     "url": "{shop_url}",
     "align": "left",
     "style": ""

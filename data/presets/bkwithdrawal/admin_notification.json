@@ -4,7 +4,9 @@
   "en": "New withdrawal {request_id} for order {order_reference}",
   "fr": "Nouvelle rétractation {request_id} pour la commande {order_reference}",
   "it": "Nuovo recesso {request_id} per l'ordine {order_reference}",
-  "de": "Neuer Widerruf {request_id} zur Bestellung {order_reference}"
+  "de": "Neuer Widerruf {request_id} zur Bestellung {order_reference}",
+  "pl": "Nowe odstąpienie {request_id} od zamówienia {order_reference}",
+  "cs": "Nové odstoupení {request_id} k objednávce {order_reference}"
  },
  "blocks": {
   "es": [
@@ -183,6 +185,78 @@
    {
     "type": "text",
     "html": "<p>Die gesetzliche Erstattungsfrist läuft ab heute.</p>",
+    "align": "left",
+    "tone": "muted"
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Nowe odstąpienie od umowy",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>{firstname} {lastname} ({email}, {phone}) odstępuje od umowy dotyczącej zamówienia <b>{order_reference}</b> z dnia {purchase_date}.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p><b>Wniosek:</b> {request_id} &nbsp;·&nbsp; <b>Data:</b> {date_add} &nbsp;·&nbsp; <b>Powód:</b> {reason}</p>",
+    "tone": "neutral"
+   },
+   {
+    "type": "html",
+    "html": "{products_html}"
+   },
+   {
+    "type": "button",
+    "text": "Otwórz wniosek",
+    "url": "{bo_request_link}",
+    "align": "left",
+    "style": ""
+   },
+   {
+    "type": "text",
+    "html": "<p>Ustawowy termin na zwrot pieniędzy biegnie od dzisiaj.</p>",
+    "align": "left",
+    "tone": "muted"
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Nové odstoupení od smlouvy",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>{firstname} {lastname} ({email}, {phone}) odstupuje od smlouvy k objednávce <b>{order_reference}</b> ze dne {purchase_date}.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p><b>Žádost:</b> {request_id} &nbsp;·&nbsp; <b>Datum:</b> {date_add} &nbsp;·&nbsp; <b>Důvod:</b> {reason}</p>",
+    "tone": "neutral"
+   },
+   {
+    "type": "html",
+    "html": "{products_html}"
+   },
+   {
+    "type": "button",
+    "text": "Otevřít žádost",
+    "url": "{bo_request_link}",
+    "align": "left",
+    "style": ""
+   },
+   {
+    "type": "text",
+    "html": "<p>Zákonná lhůta pro vrácení peněz běží ode dneška.</p>",
     "align": "left",
     "tone": "muted"
    }

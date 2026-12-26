@@ -4,7 +4,9 @@
   "en": "Your withdrawal {request_id}: {status}",
   "fr": "Votre rétractation {request_id} : {status}",
   "it": "Il tuo recesso {request_id}: {status}",
-  "de": "Ihr Widerruf {request_id}: {status}"
+  "de": "Ihr Widerruf {request_id}: {status}",
+  "pl": "Twoje odstąpienie od umowy {request_id}: {status}",
+  "cs": "Vaše odstoupení od smlouvy {request_id}: {status}"
  },
  "blocks": {
   "es": [
@@ -132,6 +134,58 @@
    {
     "type": "button",
     "text": "Zu meinem Konto",
+    "url": "{my_account_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Nowe informacje o Twoim odstąpieniu od umowy, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Wniosek <b>{request_id}</b> dotyczący zamówienia {order_reference} ma teraz status <b>{status}</b>. Data aktualizacji: {update_date}.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p>{comment}</p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Przejdź do mojego konta",
+    "url": "{my_account_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Novinky k vašemu odstoupení od smlouvy, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Žádost <b>{request_id}</b> k objednávce {order_reference} je teď ve stavu <b>{status}</b>. Aktualizováno: {update_date}.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p>{comment}</p>",
+    "tone": "primary"
+   },
+   {
+    "type": "button",
+    "text": "Přejít do mého účtu",
     "url": "{my_account_url}",
     "align": "left",
     "style": ""

@@ -4,7 +4,9 @@
   "en": "Your business account is active",
   "fr": "Votre compte professionnel est actif",
   "it": "Il tuo account professionale è attivo",
-  "de": "Ihr Geschäftskonto ist aktiv"
+  "de": "Ihr Geschäftskonto ist aktiv",
+  "pl": "Twoje konto biznesowe jest aktywne",
+  "cs": "Váš firemní účet je aktivní"
  },
  "blocks": {
   "es": [
@@ -107,6 +109,48 @@
    {
     "type": "button",
     "text": "Zu meinem Konto",
+    "url": "{my_account_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Możesz już zamawiać, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Zatwierdziliśmy Twoje konto biznesowe w sklepie {shop_name}. Po zalogowaniu zobaczysz swoje ceny i warunki.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Przejdź do mojego konta",
+    "url": "{my_account_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Už můžete objednávat, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Schválili jsme váš firemní účet v obchodě {shop_name}. Po přihlášení uvidíte své ceny a podmínky.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Přejít do mého účtu",
     "url": "{my_account_url}",
     "align": "left",
     "style": ""

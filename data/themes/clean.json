@@ -5,14 +5,18 @@
   "es": "Limpio",
   "fr": "Épuré",
   "it": "Pulito",
-  "de": "Klar"
+  "de": "Klar",
+  "pl": "Przejrzysty",
+  "cs": "Čistý"
  },
  "description": {
   "en": "Arial throughout, centred logo and a thin line of colour. Nothing calls attention to itself.",
   "es": "Arial en todo, logo centrado y un filete de color. Nada llama la atención sobre sí mismo.",
   "fr": "Arial partout, logo centré et un fin liseré de couleur. Rien n'attire l'attention sur soi.",
   "it": "Arial ovunque, logo centrato e un filetto di colore. Niente attira l'attenzione su di sé.",
-  "de": "Durchgehend Arial, zentriertes Logo und eine dünne Farblinie. Nichts drängt sich auf."
+  "de": "Durchgehend Arial, zentriertes Logo und eine dünne Farblinie. Nichts drängt sich auf.",
+  "pl": "Wszędzie Arial, logo na środku i cienka linia koloru. Nic nie odciąga uwagi.",
+  "cs": "Všude Arial, logo uprostřed a tenká barevná linka. Nic na sebe nestrhává pozornost."
  },
  "settings": {
   "width": 600,

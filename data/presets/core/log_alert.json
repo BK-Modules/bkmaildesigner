@@ -4,7 +4,9 @@
   "en": "Alert from the shop log",
   "fr": "Alerte du journal de la boutique",
   "it": "Avviso dal registro del negozio",
-  "de": "Meldung aus dem Shop-Protokoll"
+  "de": "Meldung aus dem Shop-Protokoll",
+  "pl": "Alert z dziennika sklepu",
+  "cs": "Upozornění z protokolu obchodu"
  },
  "blocks": {
   "es": [
@@ -107,6 +109,48 @@
    {
     "type": "button",
     "text": "Zum Back-Office",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "W dzienniku pojawił się wpis",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>PrestaShop zapisał alert w dzienniku sklepu. Zajrzyj do sekcji Zaawansowane › Logi.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Przejdź do panelu administracyjnego",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "V protokolu je nový záznam",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>PrestaShop zapsal do protokolu obchodu upozornění. Najdete ho v sekci Nástroje › Chybové záznamy.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Přejít do administrace",
     "url": "{shop_url}",
     "align": "left",
     "style": ""

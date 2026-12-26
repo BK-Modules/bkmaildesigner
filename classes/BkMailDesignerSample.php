@@ -7,6 +7,9 @@
  * de ejemplo. Una variable que no está en ninguna de las dos listas se deja visible como
  * {variable}: en la vista previa es mejor verla que esconderla.
  *
+ * Los textos de ejemplo salen del XLF de tienda en el idioma del correo que se enseña, igual que
+ * las etiquetas de la tabla de pedido: aquí solo va su origen en inglés.
+ *
  * @author BK Modules
  */
 if (!defined('_PS_VERSION_')) {
@@ -18,10 +21,11 @@ class BkMailDesignerSample
     /**
      * @param array   $names  Variables de la plantilla, sin llaves
      * @param Context $context
+     * @param int     $idLang Idioma del correo; sin él, el del contexto
      *
      * @return array {clave} => valor, incluidas las globales que añade Mail::send
      */
-    public static function vars(array $names, Context $context)
+    public static function vars(array $names, Context $context, $idLang = 0)
     {
         // Lo que el comerciante haya fijado manda sobre lo automático: lo puso a propósito, y el
         // campo llega relleno con el valor automático, así que dejarlo tal cual no cambia nada.
@@ -30,7 +34,8 @@ class BkMailDesignerSample
             BkMailDesignerConfig::getSamples((int) $context->shop->id)
         );
         $link = $context->link;
-        $idLang = (int) $context->language->id;
+        $idLang = (int) $idLang ?: (int) $context->language->id;
+        $texts = self::texts($idLang);
         $vars = [
             '{shop_logo}' => self::logoUrl(),
             '{shop_name}' => Configuration::get('PS_SHOP_NAME', null, null, (int) $context->shop->id),
@@ -45,7 +50,7 @@ class BkMailDesignerSample
         $order = self::lastOrder($context);
         if ($order) {
             $vars = array_merge($vars, BkMailDesignerOrderVars::forOrder($order, $context));
-            $vars['{voucher_num}'] = 'BIENVENIDA10';
+            $vars['{voucher_num}'] = $texts['voucher'];
             $moneda = new Currency((int) $order->id_currency);
             $vars['{voucher_amount}'] = BkMailDesignerOrderVars::price(10, (string) $moneda->iso_code, $context);
         }
@@ -53,7 +58,7 @@ class BkMailDesignerSample
         foreach ($names as $name) {
             $key = '{' . $name . '}';
             if (!isset($vars[$key])) {
-                $vars[$key] = self::generic($name, $context);
+                $vars[$key] = self::generic($name, $context, $texts);
             }
         }
 
@@ -62,6 +67,46 @@ class BkMailDesignerSample
         }
 
         return $vars;
+    }
+
+    /**
+     * Los textos de ejemplo en el idioma del correo.
+     *
+     * @param int $idLang
+     *
+     * @return array
+     */
+    private static function texts($idLang)
+    {
+        $language = new Language((int) $idLang);
+        $locale = Validate::isLoadedObject($language) ? $language->locale : 'en-US';
+
+        $texts = [
+            'firstname' => 'Mary',
+            'lastname' => 'Taylor',
+            'email' => 'mary@example.com',
+            'employee' => 'Anne Cooper',
+            'message' => 'Hi, could you confirm the delivery date? Thank you.',
+            'reply' => 'Hi Mary, your order ships tomorrow and will reach you within 48 hours. Best regards.',
+            'comment' => 'We spoke to the customer by phone and are waiting for an answer.',
+            'product' => 'Sample product',
+            'filename' => 'products.csv',
+            'return_state' => 'Package received',
+            'voucher' => 'WELCOME10',
+            'bank' => 'Example Bank',
+            'address' => '1 Example Street<br>10001 Example City',
+            'carrier' => 'Example Carrier',
+            'payment' => 'Card',
+            'status' => 'Accepted',
+            'reason' => 'Not what I expected',
+            'post_title' => 'Sample blog post',
+            'comment_content' => 'Very useful, thanks for the post.',
+        ];
+        foreach ($texts as $key => $source) {
+            $texts[$key] = \BkModules\I18n\V1\Translations::trans('bkmaildesigner', 'Modules.Bkmaildesigner.Shop', $locale, $source);
+        }
+
+        return $texts;
     }
 
     /**
@@ -118,8 +163,14 @@ class BkMailDesignerSample
 
     /**
      * Valor de ejemplo para una variable sin dato real, por familia de nombre.
+     *
+     * @param string  $name
+     * @param Context $context
+     * @param array   $texts   Los de texts()
+     *
+     * @return string
      */
-    private static function generic($name, Context $context)
+    private static function generic($name, Context $context, array $texts)
     {
         // Los importes de ejemplo llevan la moneda y el formato de la tienda: un escaparate en
         // dólares no puede ver euros en su propia vista previa.
@@ -127,38 +178,39 @@ class BkMailDesignerSample
         $importe = function ($cantidad) use ($iso, $context) {
             return BkMailDesignerOrderVars::price($cantidad, $iso, $context);
         };
+        $shopName = (string) Configuration::get('PS_SHOP_NAME', null, null, (int) $context->shop->id);
+        $block = $texts['firstname'] . ' ' . $texts['lastname'] . '<br>' . $texts['address'];
         $samples = [
-            'firstname' => 'María', 'lastname' => 'García', 'email' => 'maria@ejemplo.com',
+            'firstname' => $texts['firstname'], 'lastname' => $texts['lastname'], 'email' => $texts['email'],
             'passwd' => '••••••••', 'url' => $context->link->getPageLink('my-account', true),
             'link' => $context->link->getPageLink('my-account', true),
             'order_name' => 'KHWLILZLL', 'id_order' => '1042', 'order_link' => $context->link->getPageLink('history', true),
             'admin_order_url' => $context->link->getAdminLink('AdminOrders', true, ['route' => 'admin_orders_view', 'orderId' => 1042]),
             'date' => Tools::displayDate(date('Y-m-d H:i:s'), true),
-            'message' => 'Hola, ¿podríais confirmarme la fecha de entrega? Gracias.',
-            'reply' => 'Hola María, tu pedido sale mañana y te llegará en 48 horas. Un saludo.',
-            'comment' => 'Cliente atendida por teléfono, pendiente de respuesta.',
-            'messages' => 'Hola, ¿podríais confirmarme la fecha de entrega? Gracias.',
-            'employee' => 'Ana López', 'attached_file' => '-', 'product_name' => 'Producto de ejemplo',
-            'product' => 'Producto de ejemplo', 'qty' => '0', 'last_qty' => '3',
-            'followup' => 'https://www.correos.es/seguimiento/PQ123456789ES',
-            'meta_products' => 'Producto de ejemplo', 'filename' => 'productos.csv',
-            'id_order_return' => '7', 'state_order_return' => 'Paquete recibido',
-            'voucher_num' => 'BIENVENIDA10', 'voucher_amount' => $importe(10),
-            'bankwire_owner' => 'BK Modules SL', 'bankwire_details' => 'ES12 3456 7890 1234 5678 9012',
-            'bankwire_address' => 'Banco Ejemplo, Santander', 'check_name' => 'BK Modules SL',
-            'check_address_html' => 'Calle Ejemplo 1<br>39001 Santander',
-            'carrier' => 'Correos Express', 'payment' => 'Tarjeta',
+            'message' => $texts['message'],
+            'reply' => $texts['reply'],
+            'comment' => $texts['comment'],
+            'messages' => $texts['message'],
+            'employee' => $texts['employee'], 'attached_file' => '-', 'product_name' => $texts['product'],
+            'product' => $texts['product'], 'qty' => '0', 'last_qty' => '3',
+            'followup' => 'https://www.example.com/tracking/PQ123456789',
+            'meta_products' => $texts['product'], 'filename' => $texts['filename'],
+            'id_order_return' => '7', 'state_order_return' => $texts['return_state'],
+            'voucher_num' => $texts['voucher'], 'voucher_amount' => $importe(10),
+            'bankwire_owner' => $shopName, 'bankwire_details' => 'ES12 3456 7890 1234 5678 9012',
+            'bankwire_address' => $texts['bank'], 'check_name' => $shopName,
+            'check_address_html' => $texts['address'],
+            'carrier' => $texts['carrier'], 'payment' => $texts['payment'],
             'total_paid' => $importe(148.99), 'total_products' => $importe(148.99),
             'total_discounts' => $importe(0), 'total_shipping' => $importe(0),
             'total_tax_paid' => $importe(25.85),
-            'delivery_block_html' => 'María García<br>Calle Ejemplo 1<br>39001 Santander<br>España',
-            'invoice_block_html' => 'María García<br>Calle Ejemplo 1<br>39001 Santander<br>España',
-            'products' => BkMailDesignerOrderVars::productRow('BKALT', 'Producto de ejemplo', $importe(49.99), 1, $importe(49.99)),
+            'delivery_block_html' => $block,
+            'invoice_block_html' => $block,
+            'products' => BkMailDesignerOrderVars::productRow('BKALT', $texts['product'], $importe(49.99), 1, $importe(49.99)),
             'discounts' => '', 'recycled_packaging_label' => '',
-            'status' => 'Aceptada', 'reason' => 'No es lo que esperaba',
-            'comment' => 'Cliente atendida por teléfono, pendiente de respuesta.',
-            'discount' => 'BIENVENIDA10', 'phone' => '+34 600 000 000',
-            'post_title' => 'Artículo de ejemplo del blog', 'comment_content' => 'Muy útil, gracias por el artículo.',
+            'status' => $texts['status'], 'reason' => $texts['reason'],
+            'discount' => $texts['voucher'], 'phone' => '+34 600 000 000',
+            'post_title' => $texts['post_title'], 'comment_content' => $texts['comment_content'],
             'current_coverage' => '3', 'warning_coverage' => '7',
         ];
         if (isset($samples[$name])) {
@@ -167,12 +219,12 @@ class BkMailDesignerSample
 
         // Familias de nombre: un módulo de terceros llama a lo mismo de muchas maneras y la vista
         // previa tiene que enseñar algo creíble sin conocer ese módulo.
-        $rows = BkMailDesignerOrderVars::productRow('BKALT', 'Producto de ejemplo', $importe(49.99), 1, $importe(49.99));
+        $rows = BkMailDesignerOrderVars::productRow('BKALT', $texts['product'], $importe(49.99), 1, $importe(49.99));
         $suffixes = [
             '_html' => $rows, '_url' => $context->link->getPageLink('index', true),
             '_link' => $context->link->getPageLink('index', true), '_id' => '1042',
             '_reference' => 'KHWLILZLL', '_date' => Tools::displayDate(date('Y-m-d H:i:s'), true),
-            '_email' => 'maria@ejemplo.com', '_name' => 'María García', '_message' => $samples['message'],
+            '_email' => $texts['email'], '_name' => $texts['firstname'] . ' ' . $texts['lastname'], '_message' => $samples['message'],
         ];
         foreach ($suffixes as $suffix => $value) {
             if (substr($name, -Tools::strlen($suffix)) === $suffix) {

@@ -4,7 +4,9 @@
   "en": "Credit slip for order {order_name}",
   "fr": "Avoir pour la commande {order_name}",
   "it": "Nota di credito per l'ordine {order_name}",
-  "de": "Gutschrift für Bestellung {order_name}"
+  "de": "Gutschrift für Bestellung {order_name}",
+  "pl": "Potwierdzenie zwrotu do zamówienia {order_name}",
+  "cs": "Dobropis k objednávce {order_name}"
  },
  "blocks": {
   "es": [
@@ -107,6 +109,48 @@
    {
     "type": "button",
     "text": "Meine Gutschriften ansehen",
+    "url": "{history_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Masz potwierdzenie zwrotu, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Wystawiliśmy potwierdzenie zwrotu do zamówienia <b>{order_name}</b>. Znajdziesz je na swoim koncie.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Zobacz moje potwierdzenia zwrotu",
+    "url": "{history_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Máte dobropis, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>K objednávce <b>{order_name}</b> jsme vystavili dobropis. Najdete ho ve svém účtu.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Zobrazit moje dobropisy",
     "url": "{history_url}",
     "align": "left",
     "style": ""

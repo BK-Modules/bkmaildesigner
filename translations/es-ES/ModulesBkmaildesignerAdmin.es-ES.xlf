@@ -2178,6 +2178,26 @@
         <source>Could not connect: %reason%</source>
         <target>No se pudo conectar: %reason%</target>
       </trans-unit>
+      <trans-unit id="59c582c04f9eb6a5e4530db9cd5803a0">
+        <source>Addresses to show</source>
+        <target>Direcciones que se muestran</target>
+      </trans-unit>
+      <trans-unit id="130c5b3473c57faa76e2a1c54e26f88e">
+        <source>Both</source>
+        <target>Las dos</target>
+      </trans-unit>
+      <trans-unit id="a42b5dcae5d64080042608b3e1fbbdf2">
+        <source>Billing only</source>
+        <target>Solo facturación</target>
+      </trans-unit>
+      <trans-unit id="f020c1901b2615f448abbee350570494">
+        <source>Delivery only</source>
+        <target>Solo entrega</target>
+      </trans-unit>
+      <trans-unit id="dbfb0e02ecdfb4018ca545c5a934f7d2">
+        <source>Email width</source>
+        <target>Ancho del correo</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

@@ -4,7 +4,9 @@
   "en": "Out of stock: {product}",
   "fr": "Rupture de stock : {product}",
   "it": "Esaurito: {product}",
-  "de": "Nicht auf Lager: {product}"
+  "de": "Nicht auf Lager: {product}",
+  "pl": "Brak w magazynie: {product}",
+  "cs": "Není skladem: {product}"
  },
  "blocks": {
   "es": [
@@ -102,6 +104,46 @@
    {
     "type": "button",
     "text": "Zum Katalog",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Skończył się produkt",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "box",
+    "html": "<p>Produktu <b>{product}</b> nie ma w magazynie. Obecna ilość: {qty}. Ostatnia sprzedaż, w sztukach: {last_qty}.</p>",
+    "tone": "warning"
+   },
+   {
+    "type": "button",
+    "text": "Przejdź do katalogu",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Došel produkt",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "box",
+    "html": "<p>Produkt <b>{product}</b> není skladem. Současný počet: {qty}. Poslední prodej v kusech: {last_qty}.</p>",
+    "tone": "warning"
+   },
+   {
+    "type": "button",
+    "text": "Přejít do katalogu",
     "url": "{shop_url}",
     "align": "left",
     "style": ""

@@ -4,7 +4,9 @@
   "en": "We have received your withdrawal {request_id}",
   "fr": "Nous avons reçu votre rétractation {request_id}",
   "it": "Abbiamo ricevuto il tuo recesso {request_id}",
-  "de": "Wir haben Ihren Widerruf {request_id} erhalten"
+  "de": "Wir haben Ihren Widerruf {request_id} erhalten",
+  "pl": "Otrzymaliśmy Twoje odstąpienie od umowy {request_id}",
+  "cs": "Přijali jsme vaše odstoupení od smlouvy {request_id}"
  },
  "blocks": {
   "es": [
@@ -148,6 +150,64 @@
    {
     "type": "text",
     "html": "<p>Bewahren Sie diese E-Mail auf: sie belegt, dass Sie Ihr Recht fristgerecht ausgeübt haben. Wir erstatten den Betrag, sobald die Ware bei uns eingeht.</p>",
+    "align": "left",
+    "tone": "muted"
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Odstąpienie od umowy przyjęte, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Zarejestrowaliśmy Twoje odstąpienie od umowy dotyczącej zamówienia <b>{order_reference}</b> z dnia {purchase_date}. Data wniosku: {date_add}.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p><b>Wniosek:</b> {request_id} &nbsp;·&nbsp; <b>Powód:</b> {reason}</p>",
+    "tone": "neutral"
+   },
+   {
+    "type": "html",
+    "html": "{products_html}"
+   },
+   {
+    "type": "text",
+    "html": "<p>Zachowaj tę wiadomość: to dowód, że skorzystano z prawa odstąpienia w terminie. Zwrócimy pieniądze, gdy tylko otrzymamy towar.</p>",
+    "align": "left",
+    "tone": "muted"
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Odstoupení od smlouvy přijato, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Zaevidovali jsme vaše odstoupení od smlouvy k objednávce <b>{order_reference}</b> ze dne {purchase_date}. Datum žádosti: {date_add}.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p><b>Žádost:</b> {request_id} &nbsp;·&nbsp; <b>Důvod:</b> {reason}</p>",
+    "tone": "neutral"
+   },
+   {
+    "type": "html",
+    "html": "{products_html}"
+   },
+   {
+    "type": "text",
+    "html": "<p>Tento e-mail si uschovejte: je dokladem, že jste své právo uplatnili včas. Peníze vám vrátíme, jakmile zboží obdržíme.</p>",
     "align": "left",
     "tone": "muted"
    }

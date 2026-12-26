@@ -5,14 +5,18 @@
   "es": "Corporativo",
   "fr": "Corporate",
   "it": "Corporate",
-  "de": "Corporate"
+  "de": "Corporate",
+  "pl": "Firmowy",
+  "cs": "Firemní"
  },
  "description": {
   "en": "Logo left under a navy rule, small-caps titles, striped order lines and a dark footer. Sober and corporate.",
   "es": "Logo a la izquierda bajo un filete azul marino, titulares en versales, líneas de pedido rayadas y pie oscuro. Sobrio y corporativo.",
   "fr": "Logo à gauche sous un filet bleu marine, titres en capitales, lignes de commande zébrées et pied de page sombre. Sobre et corporate.",
   "it": "Logo a sinistra sotto un filetto blu notte, titoli in maiuscoletto, righe d'ordine zebrate e piè di pagina scuro. Sobrio e aziendale.",
-  "de": "Logo links unter einer marineblauen Linie, Versalien-Titel, gestreifte Bestellzeilen und dunkle Fußzeile. Nüchtern und korporativ."
+  "de": "Logo links unter einer marineblauen Linie, Versalien-Titel, gestreifte Bestellzeilen und dunkle Fußzeile. Nüchtern und korporativ.",
+  "pl": "Logo po lewej pod granatową linią, tytuły wielkimi literami, naprzemienne tło pozycji zamówienia i ciemna stopka. Stonowany i oficjalny.",
+  "cs": "Logo vlevo pod tmavě modrou linkou, nadpisy velkými písmeny, položky objednávky se střídavým pozadím a tmavé zápatí. Střídmý a oficiální."
  },
  "settings": {
   "width": 600,

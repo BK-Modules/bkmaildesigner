@@ -4,7 +4,9 @@
   "en": "Payment received for order {order_name}",
   "fr": "Paiement reçu pour la commande {order_name}",
   "it": "Pagamento ricevuto per l'ordine {order_name}",
-  "de": "Zahlung für Bestellung {order_name} erhalten"
+  "de": "Zahlung für Bestellung {order_name} erhalten",
+  "pl": "Otrzymano płatność za zamówienie {order_name}",
+  "cs": "Přijali jsme platbu za objednávku {order_name}"
  },
  "blocks": {
   "es": [
@@ -107,6 +109,48 @@
    {
     "type": "button",
     "text": "Bestellung verfolgen",
+    "url": "{history_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Otrzymaliśmy Twoją płatność, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Płatność za zamówienie <b>{order_name}</b> jest potwierdzona. Już je przygotowujemy.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Śledź moje zamówienie",
+    "url": "{history_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Vaši platbu jsme přijali, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Platba za objednávku <b>{order_name}</b> je potvrzená. Už ji připravujeme.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Sledovat objednávku",
     "url": "{history_url}",
     "align": "left",
     "style": ""

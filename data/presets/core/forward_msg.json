@@ -4,7 +4,9 @@
   "en": "Thread from {firstname} {lastname} forwarded by {employee}",
   "fr": "Fil de {firstname} {lastname} transféré par {employee}",
   "it": "Conversazione di {firstname} {lastname} inoltrata da {employee}",
-  "de": "Konversation von {firstname} {lastname}, weitergeleitet von {employee}"
+  "de": "Konversation von {firstname} {lastname}, weitergeleitet von {employee}",
+  "pl": "Rozmowa z: {firstname} {lastname}, przekazuje: {employee}",
+  "cs": "Konverzace: {firstname} {lastname}, předává: {employee}"
  },
  "blocks": {
   "es": [
@@ -129,6 +131,62 @@
    {
     "type": "text",
     "html": "<p>{employee} leitet Ihnen die Konversation mit {firstname} {lastname} weiter.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p>{comment}</p>",
+    "tone": "primary"
+   },
+   {
+    "type": "divider"
+   },
+   {
+    "type": "text",
+    "html": "<p>{messages}</p>",
+    "align": "left",
+    "tone": "normal"
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Przekazano Ci rozmowę",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>{employee} przekazuje Ci rozmowę z: {firstname} {lastname}.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "box",
+    "html": "<p>{comment}</p>",
+    "tone": "primary"
+   },
+   {
+    "type": "divider"
+   },
+   {
+    "type": "text",
+    "html": "<p>{messages}</p>",
+    "align": "left",
+    "tone": "normal"
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Byla vám předána konverzace",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>{employee} vám předává konverzaci. Zákazník: {firstname} {lastname}.</p>",
     "align": "left",
     "tone": "normal"
    },

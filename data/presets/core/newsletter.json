@@ -4,7 +4,9 @@
   "en": "News from {shop_name}",
   "fr": "Actualités de {shop_name}",
   "it": "Novità da {shop_name}",
-  "de": "Neues von {shop_name}"
+  "de": "Neues von {shop_name}",
+  "pl": "Nowości ze sklepu {shop_name}",
+  "cs": "Novinky z obchodu {shop_name}"
  },
  "blocks": {
   "es": [
@@ -138,6 +140,60 @@
    {
     "type": "text",
     "html": "<p>Sie erhalten diese E-Mail, weil Sie unseren Newsletter abonniert haben.</p>",
+    "align": "left",
+    "tone": "muted"
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Cześć {firstname},",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>{message}</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Przejdź do sklepu",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   },
+   {
+    "type": "text",
+    "html": "<p>Otrzymujesz tę wiadomość, ponieważ subskrybujesz nasz newsletter.</p>",
+    "align": "left",
+    "tone": "muted"
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Dobrý den, {firstname},",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>{message}</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Přejít do obchodu",
+    "url": "{shop_url}",
+    "align": "left",
+    "style": ""
+   },
+   {
+    "type": "text",
+    "html": "<p>Tento e-mail dostáváte, protože odebíráte naše novinky.</p>",
     "align": "left",
     "tone": "muted"
    }

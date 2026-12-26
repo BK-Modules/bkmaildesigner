@@ -4,7 +4,9 @@
   "en": "Changes to order {order_name}",
   "fr": "Modifications de la commande {order_name}",
   "it": "Modifiche all'ordine {order_name}",
-  "de": "Änderungen an Bestellung {order_name}"
+  "de": "Änderungen an Bestellung {order_name}",
+  "pl": "Zmiany w zamówieniu {order_name}",
+  "cs": "Změny v objednávce {order_name}"
  },
  "blocks": {
   "es": [
@@ -107,6 +109,48 @@
    {
     "type": "button",
     "text": "Bestellung ansehen",
+    "url": "{history_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "pl": [
+   {
+    "type": "heading",
+    "text": "Zaktualizowaliśmy Twoje zamówienie, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Zamówienie <b>{order_name}</b> zostało zmienione. Aktualne szczegóły zobaczysz na swoim koncie.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Zobacz moje zamówienie",
+    "url": "{history_url}",
+    "align": "left",
+    "style": ""
+   }
+  ],
+  "cs": [
+   {
+    "type": "heading",
+    "text": "Vaši objednávku jsme upravili, {firstname}",
+    "size": "h1",
+    "align": "left"
+   },
+   {
+    "type": "text",
+    "html": "<p>Objednávka <b>{order_name}</b> se změnila. Aktuální podrobnosti najdete ve svém účtu.</p>",
+    "align": "left",
+    "tone": "normal"
+   },
+   {
+    "type": "button",
+    "text": "Zobrazit moji objednávku",
     "url": "{history_url}",
     "align": "left",
     "style": ""
